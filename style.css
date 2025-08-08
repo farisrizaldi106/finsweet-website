@@ -1,0 +1,56 @@
+body{
+    font-family: 'Poppins';
+}
+/* NAVBAR START */
+.navbar{
+    justify-content: space-between;
+    position: fixed;
+}
+.navbar-brand{
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar-nav{
+    font-family: 'Inter', sans-serif;
+}
+/* NAVBAR END */
+.container-career-title{
+    width: 100%;
+    position: relative;
+}
+.container-career-title img{
+    width: 100%;
+}
+.body{
+    display: flex;
+}
+
+.text-box{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.text-box h1{
+    font-size: 20vw;
+    font-weight: bold;
+    background-image: url(/assets/Image.png);
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+table tr td:empty {
+    width: 50px;
+}
+
+
+
+table tr td {
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    
+}
+
